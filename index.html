@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Логотип TengriTor</title>
-<meta name="claude:search" content="Страница с файлами логотипа TengriTor. Здесь показаны все версии логотипа, цветные и чёрно-белые, каждую можно скачать в PDF, SVG или PNG, а также смотрят фирменные цвета. Тёмно-синяя обложка с крупным круглым знаком, светлые разделы ниже. Брендбук, медиакит, логобук.">
+<meta name="claude:search" content="Страница с файлами логотипа TengriTor. Здесь показаны все версии логотипа, цветные и чёрно-белые, каждую можно скачать в PDF, SVG или PNG, а также смотрят фирменные цвета, шрифты, отступы и правила. Тёмно-синяя обложка с крупным круглым знаком, светлые разделы ниже. Брендбук, медиакит, логобук.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="description" content="Файлы логотипа для печати, сайта и документов">
@@ -73,6 +73,37 @@ dd b{display:block;color:#fff;margin-bottom:4px}
 .sw span{display:block;font-size:14px;line-height:1.7}
 .note{color:var(--soft);max-width:44em}
 
+.head{display:flex;flex-wrap:wrap;gap:4px 26px;margin:0 0 clamp(36px,6vw,64px)}
+.head a{color:#cfdeec;font-size:15px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.head a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.lead{max-width:44em;margin-top:14px;color:var(--soft)}
+.type{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:56px;padding-top:36px;border-top:1px solid var(--line)}
+.type .a{font:800 clamp(24px,3.2vw,38px)/1.1 Montserrat,Arial,sans-serif;text-transform:uppercase;overflow-wrap:break-word}
+.type .b{font-size:clamp(20px,2.2vw,26px);line-height:1.4}
+.type p+p{margin-top:16px}
+.type a{color:var(--blue)}
+.sec{padding-block:clamp(48px,6vw,88px)}
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,56px);align-items:center;margin-top:36px}
+.zone{--w:min(520px,68vw);justify-self:center;border:1px dashed var(--sky);background:var(--light);padding:calc(var(--w)*.0882);position:relative}
+.zone img{width:var(--w);outline:1px solid #9fd3f3}
+.zone b{position:absolute;color:var(--blue);font-size:14px;line-height:1}
+.zone b:nth-of-type(1){left:50%;top:calc(var(--w)*.0441);transform:translate(-50%,-50%)}
+.zone b:nth-of-type(2){left:calc(var(--w)*.0441);top:50%;transform:translate(-50%,-50%)}
+.min{list-style:none;margin:20px 0 0;padding:0}
+.min li{padding:12px 0;border-top:1px solid var(--line)}
+.min b{display:block}
+.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 16px;margin-top:36px}
+.six figure{margin:0}
+.six .view{overflow:hidden}
+.six span{display:block;font-weight:400;color:var(--soft);font-size:15px}
+.no{background:var(--light)}
+.no .view{background:#fff;position:relative}
+.no .view::after{content:"\d7";position:absolute;right:14px;top:12px;width:28px;height:28px;background:#c8322f;color:#fff;font:700 20px/27px Arial,sans-serif;text-align:center}
+.swap{display:flex;gap:4%;width:72%;aspect-ratio:561/99}
+.swap i{background:url(files/SVG/TengriTor_horizontal_color.svg) no-repeat}
+.swap i:first-child{flex:432;background-size:129.9% auto;background-position:100% 0}
+.swap i:last-child{flex:99;background-size:566.7% auto;background-position:0 0}
+
 footer{background:var(--deep);color:#b9cde0}
 footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;padding-block:36px}
 footer img{width:190px}
@@ -86,6 +117,11 @@ dl{grid-template-columns:minmax(0,1fr)}
 .grid{gap:28px 12px}
 .grid figure,.grid .big{grid-column:1/-1}
 .view,.big .view{height:200px}
+.two,.type{grid-template-columns:minmax(0,1fr)}
+.six{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+.six .view{height:130px}
+.six .view>*{width:80%}
+.zone{--w:68vw}
 .sw{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
 }
 </style>
@@ -94,6 +130,7 @@ dl{grid-template-columns:minmax(0,1fr)}
 <header>
   <img class="ring" src="files/SVG/TengriTor_mark_color.svg" alt="">
   <div class="in">
+    <nav class="head"><a href="#versii">Версии</a><a href="#faily">Форматы</a><a href="#cveta">Цвета и шрифты</a><a href="#otstupy">Отступы</a><a href="#fony">Фоны</a><a href="#nelzya">Как нельзя</a></nav>
     <img class="logo" src="files/SVG/TengriTor_horizontal_on-dark.svg" width="561" height="99" alt="TengriTor, Wind Solar Energy">
     <h1>Файлы логотипа</h1>
     <p>Для печати, сайта и документов. Скачайте всё сразу или выберите нужный файл ниже.</p>
@@ -102,7 +139,7 @@ dl{grid-template-columns:minmax(0,1fr)}
 </header>
 
 <main>
-<section class="pick"><div class="in">
+<section class="pick" id="versii"><div class="in">
   <h2>Все версии</h2>
   <div class="set"><h3>Горизонтальный</h3><p>Основная версия. Подходит почти везде.</p>
 <div class="grid">
@@ -131,7 +168,7 @@ dl{grid-template-columns:minmax(0,1fr)}
 
 </div></section>
 
-<section class="which"><div class="in">
+<section class="which" id="faily"><div class="in">
   <h2>Какой файл брать</h2>
   <dl>
     <div><dt>PDF</dt><dd><b>Для печати</b>Визитки, баннеры, вывески, плёнка. Отправляйте в типографию. Открывается в CorelDRAW и Illustrator.</dd></div>
@@ -140,8 +177,8 @@ dl{grid-template-columns:minmax(0,1fr)}
   </dl>
 </div></section>
 
-<section class="col"><div class="in">
-  <h2>Цвета</h2>
+<section class="col" id="cveta"><div class="in">
+  <h2>Цвета и шрифты</h2>
   <div class="sw">
     <div><i style="background:#01275A"></i><b>Тёмно-синий</b><span>HEX #01275A</span><span>RGB 1, 39, 90</span><span>CMYK 99, 57, 0, 65</span></div>
     <div><i style="background:#006FBD"></i><b>Синий</b><span>HEX #006FBD</span><span>RGB 0, 111, 189</span><span>CMYK 100, 41, 0, 26</span></div>
@@ -149,6 +186,44 @@ dl{grid-template-columns:minmax(0,1fr)}
     <div><i style="background:#03182B"></i><b>Глубокий синий</b><span>HEX #03182B</span><span>RGB 3, 24, 43</span><span>CMYK 93, 44, 0, 83</span></div>
   </div>
   <p class="note">Перед большим тиражом попросите типографию сделать цветопробу: на бумаге цвет немного отличается от экрана.</p>
+  <div class="type">
+    <div><p class="a">Энергия ветра и солнца</p><p><b>Montserrat ExtraBold</b><br>Заголовки, всегда заглавными. <a href="https://fonts.google.com/specimen/Montserrat">Скачать шрифт</a></p></div>
+    <div><p class="b">Текст, таблицы и подписи в документах</p><p><b>Open Sans Regular и Bold</b><br>Основной текст, 9–11 pt в документах. <a href="https://fonts.google.com/specimen/Open+Sans">Скачать шрифт</a></p></div>
+  </div>
+</div></section>
+<section class="sec" id="otstupy"><div class="in">
+  <h2>Отступы и размер</h2>
+  <div class="two">
+    <div class="zone"><b>x</b><b>x</b><img src="files/SVG/TengriTor_horizontal_color.svg" alt="Логотип со свободным полем вокруг"></div>
+    <div><p>Вокруг логотипа оставляйте пустое место не меньше x. Это высота букв в слове TENGRITOR. Текст, фото и край листа туда не заходят.</p>
+    <h3 style="margin-top:28px">Минимальная ширина</h3>
+    <ul class="min"><li><b>Горизонтальный</b>30 мм в печати, 120 px на экране</li><li><b>Вертикальный</b>20 мм в печати, 80 px на экране</li><li><b>Только знак</b>8 мм в печати, 24 px на экране</li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec" id="fony" style="padding-top:0"><div class="in">
+  <h2>Логотип на фонах</h2>
+  <p class="lead">На фотографию ставьте белый логотип.</p>
+  <div class="six">
+<figure><div class="view" style="background:#fff;box-shadow:inset 0 0 0 1px var(--line);clip-path:none"><img src="files/SVG/TengriTor_horizontal_color.svg" alt=""></div><figcaption>Белый<span>цветной логотип</span></figcaption></figure>
+<figure><div class="view" style="background:#F3F8FC"><img src="files/SVG/TengriTor_horizontal_color.svg" alt=""></div><figcaption>Светлый<span>цветной логотип</span></figcaption></figure>
+<figure><div class="view" style="background:#01275A"><img src="files/SVG/TengriTor_horizontal_on-dark.svg" alt=""></div><figcaption>Тёмно-синий<span>цветной для тёмного фона</span></figcaption></figure>
+<figure><div class="view" style="background:#03182B"><img src="files/SVG/TengriTor_horizontal_on-dark.svg" alt=""></div><figcaption>Глубокий синий<span>цветной для тёмного фона</span></figcaption></figure>
+<figure><div class="view" style="background:#006FBD"><img src="files/SVG/TengriTor_horizontal_white.svg" alt=""></div><figcaption>Синий<span>белый логотип</span></figcaption></figure>
+<figure><div class="view" style="background:#159FE6"><img src="files/SVG/TengriTor_horizontal_white.svg" alt=""></div><figcaption>Голубой<span>белый логотип</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec no" id="nelzya"><div class="in">
+  <h2>Как нельзя</h2>
+  <div class="six">
+<figure><div class="view" style="background:#fff"><img src="files/SVG/TengriTor_horizontal_color.svg" alt="" style="transform:scale(1.15,.65)"></div><figcaption>Растягивать<span>пропорции не меняются</span></figcaption></figure>
+<figure><div class="view" style="background:#fff"><img src="files/SVG/TengriTor_horizontal_color.svg" alt="" style="filter:hue-rotate(-75deg) saturate(.8)"></div><figcaption>Менять цвета<span>берите готовые версии</span></figcaption></figure>
+<figure><div class="view" style="background:#fff"><img src="files/SVG/TengriTor_horizontal_color.svg" alt="" style="transform:rotate(12deg)"></div><figcaption>Поворачивать<span>логотип стоит ровно</span></figcaption></figure>
+<figure><div class="view" style="background:#fff"><div class="swap"><i></i><i></i></div></div><figcaption>Переставлять части<span>знак слева или сверху</span></figcaption></figure>
+<figure><div class="view" style="background:#fff"><img src="files/SVG/TengriTor_horizontal_color.svg" alt="" style="filter:drop-shadow(4px 6px 4px #0008)"></div><figcaption>Добавлять эффекты<span>тени, обводки, свечение</span></figcaption></figure>
+<figure><div class="view" style="background:#0086E6"><img src="files/SVG/TengriTor_horizontal_color.svg" alt=""></div><figcaption>Терять контраст<span>цветной на синем не читается</span></figcaption></figure>
+  </div>
 </div></section>
 </main>
 
