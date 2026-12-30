@@ -43,17 +43,17 @@ section{padding-block:clamp(56px,8vw,120px)}
 
 .bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
 .bar .in{display:flex;align-items:center;gap:32px;height:60px}
-.bar img{width:150px;flex:none}
-.bar nav{display:flex;gap:26px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.bar nav{display:flex;gap:30px;overflow-x:auto;scrollbar-width:none}
 .bar nav a{flex:none;color:var(--navy);text-decoration:none;font-size:15px;line-height:59px}
 .bar nav a:hover{color:var(--blue)}
 
-.cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(720px,calc(100vh - 60px));background:var(--navy);color:#fff}
-.cover>div{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px max(3vw,18px)}
-.cover .logo{width:min(330px,68vw);margin-bottom:clamp(36px,5vw,64px)}
-.cover p{font-weight:300;font-size:clamp(17px,1.5vw,20px);max-width:23em;margin:18px 0 32px;color:#d5e4f2}
-.cover>img{width:100%;height:100%;object-fit:cover;object-position:42% 50%}
-.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.cover{background:var(--navy);color:#fff}
+.cover .in{display:flex;flex-direction:column;min-height:min(760px,calc(100vh - 60px));padding-block:clamp(40px,5vw,72px)}
+.cover .logo{width:min(860px,100%);margin:auto 0}
+.base{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 56px;align-items:end;margin-top:clamp(56px,7vw,96px);padding-top:clamp(28px,3vw,40px);border-top:1px solid #3c5d88}
+.cover h1{text-wrap:balance;font-size:clamp(26px,3vw,42px)}
+.cover p{font-weight:300;font-size:clamp(17px,1.5vw,20px);margin-top:12px;color:#d5e4f2}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:10px 28px;background:var(--sky);color:var(--deep);font-weight:700;text-decoration:none}
 .btn:hover{background:#fff}
 .btn.ghost{background:none;color:#fff;box-shadow:inset 0 0 0 1px #fff}
@@ -143,12 +143,11 @@ footer a{color:#fff}
 @media(max-width:1000px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
 .bar .in{height:48px}
-.bar img{display:none}
 .bar nav{width:100%;margin:0;gap:22px}
 .bar nav a{line-height:46px}
 html{scroll-padding-top:58px}
-.cover{grid-template-columns:minmax(0,1fr)}
-.cover>img{aspect-ratio:16/10;height:auto}
+.cover .in{min-height:min(640px,calc(100vh - 48px))}
+.base{grid-template-columns:minmax(0,1fr)}
 .top,.wide,.two,.type,.which dl div{grid-template-columns:minmax(0,1fr)}
 .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .tiles span{padding:10px 12px;font-size:14px;line-height:1.35;gap:8px;min-height:58px}
@@ -167,19 +166,16 @@ footer .ring{width:420px;top:auto;bottom:-160px;opacity:.3}
 </head>
 <body>
 <div class="bar"><div class="in">
-  <img src="files/SVG/TengriTor_horizontal_color.svg" width="561" height="99" alt="TengriTor">
   <nav><a href="#logotip">Логотип</a><a href="#faily">Форматы</a><a href="#primery">Нанесение</a><a href="#cveta">Цвета и шрифты</a><a href="#pravila">Правила</a><a href="#prava">Права</a></nav>
 </div></div>
 
-<header class="cover">
-  <div>
-    <img class="logo" src="files/SVG/TengriTor_vertical_on-dark.svg" width="507" height="300" alt="TengriTor, Wind Solar Energy">
-    <h1>Логотип и фирменный стиль</h1>
-    <p>Готовые файлы для печати, сайта и документов</p>
+<header class="cover"><div class="in">
+  <img class="logo" src="files/SVG/TengriTor_horizontal_on-dark.svg" width="561" height="99" alt="TengriTor, Wind Solar Energy">
+  <div class="base">
+    <div><h1>Логотип и фирменный стиль</h1><p>Готовые файлы для печати, сайта и документов</p></div>
     <div class="btns"><a class="btn" href="files/TengriTor_logo.zip" download>Скачать всё, ZIP 7,3 МБ</a><a class="btn ghost" href="files/TengriTor_guideline.pdf" download>Гайдлайн, PDF</a></div>
   </div>
-  <img src="img/stend.webp" width="1376" height="768" alt="Выставочный стенд с логотипом TengriTor">
-</header>
+</div></header>
 
 <main>
 <section id="logotip"><div class="in">
